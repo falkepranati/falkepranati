@@ -96,13 +96,15 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 ---
 
+
 ## 📈 GitHub Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=falkepranati&bg_color=0d1117&color=d4af37&line=d4af37&point=ffd700&area=true&area_color=d4af37&hide_border=true&custom_title=Pranati%20Contribution%20Activity" width="100%" alt="Pranati's Golden GitHub Activity Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=falkepranati&bg_color=0d1117&color=d4af37&line=d4af37&point=ffd700&area=true&hide_border=true&custom_title=Pranati%20Contribution%20Activity" width="100%" alt="Pranati Contribution Activity"/>
 
 </div>
+
 
 ---
 
