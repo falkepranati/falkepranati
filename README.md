@@ -1,5 +1,4 @@
 
-
 <div align="center">
 
 # PRANATI PHALKE
@@ -54,6 +53,7 @@
 A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 **Key Features:**
+
 - Manage travel packages and destinations.
 - Maintain customer details.
 - Search trips based on budget.
@@ -68,9 +68,9 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=falkepranati&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=falkepranati&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=falkepranati&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=falkepranati&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -80,7 +80,7 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 <div align="center">
 
-<img width="80%" src="https://streak-stats.demolab.com?user=falkepranati&theme=tokyonight&hide_border=true"/>
+<img width="80%" src="https://streak-stats.demolab.com/?user=falkepranati&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -90,7 +90,7 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=falkepranati&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" width="100%"/>
+<img src="https://github-trophies.vercel.app/?username=falkepranati&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" width="100%"/>
 
 </div>
 
@@ -100,7 +100,7 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=falkepranati&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img src="https://ghchart.rshah.org/2563eb/falkepranati" alt="Pranati's GitHub Contribution Graph" width="100%"/>
 
 </div>
 
@@ -113,4 +113,3 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 **Thanks for visiting my GitHub profile!** 💙
 
 </div>
-
