@@ -1,20 +1,20 @@
 
 <div align="center">
 
-# PRANATI PHALKE
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f3a5f&height=200&section=header&text=PRANATI%20PHALKE&fontSize=42&fontColor=d4af37&animation=fadeIn&fontAlignY=35&desc=BCA%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=55&descSize=16" width="100%"/>
 
-### BCA Student | Aspiring Software Developer
+### Welcome to My GitHub Profile! 👋
 
 *Learning • Building • Growing*
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=D4AF37&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Aspiring+Software+Developer;Always+Learning+New+Technologies" />
 
 <a href="https://github.com/falkepranati">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/pranati-phalke-7b7b74370">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:falkepranati@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=falkepranati&style=flat-square&color=d4af37&label=PROFILE+VIEWS"/>
@@ -25,12 +25,14 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 BCA Student.
+Hello! I'm **Pranati Phalke**, a Bachelor of Computer Applications (BCA) student from Maharashtra, India.
+
+- 🎓 Currently pursuing BCA.
 - 💻 Interested in Software Development and Web Development.
-- 🌱 Currently improving my programming skills.
-- 🚀 Working on TravelMate – Travel Planning and Management System.
-- 🤝 Interested in learning, collaboration and new opportunities.
-- 📍 Maharashtra, India.
+- 🚀 Building practical applications and academic projects.
+- 🌱 Continuously improving my technical skills.
+- 🤝 Open to internships, collaboration and learning opportunities.
+- 🎯 Aspiring to become a Software Developer.
 
 ---
 
@@ -38,29 +40,65 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,php,html,css,javascript,mysql,git,github,vscode,eclipse"/>
+### Programming Languages & Web Technologies
+
+<img src="https://skillicons.dev/icons?i=java,python,php,html,css,javascript"/>
+
+### Database & Development Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,eclipse"/>
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## 📂 Featured Projects
 
-### ✈️ TravelMate
+### ✈️ 1. TravelMate
 
 **Travel Planning and Management System**
 
-A desktop-based application developed using Java Swing, JDBC and MySQL.
+A desktop-based application developed to manage travel packages and help customers plan trips according to their budgets.
+
+**Technologies Used:**
+- Java
+- Java Swing
+- JDBC
+- MySQL
+- Eclipse IDE
 
 **Key Features:**
-
+- Admin login and dashboard.
 - Manage travel packages and destinations.
 - Maintain customer details.
-- Search trips based on budget.
-- Plan trips and generate bills.
-- View administrative reports.
+- Search trips according to budget.
+- Trip planning and billing.
+- Administrative reports.
 
-**Technologies:** Java | Java Swing | JDBC | MySQL
+**Project Type:** Desktop Application
+
+🔗 [Explore my GitHub repositories](https://github.com/falkepranati?tab=repositories)
+
+---
+
+## 📜 Certifications & Achievements
+
+- 🐍 30 Days Python Micro Course
+- 📊 30 Days Power BI Micro Course
+- 💻 PHP and MySQL Training
+- 🤖 Gen AI Powered Data Analytics Job Simulation
+- 🌟 Yuva AI For All
+- 🎨 Adobe Creativity and Gen AI
+
+---
+
+## 📚 Currently Learning
+
+- Java Programming
+- Python Programming
+- SQL and Database Management
+- Full-Stack Development
+- Software Development Concepts
 
 ---
 
@@ -96,7 +134,6 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 ---
 
-
 ## 📈 GitHub Contribution Activity
 
 <div align="center">
@@ -105,6 +142,18 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 </div>
 
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/falkepranati">GitHub</a> •
+<a href="https://www.linkedin.com/in/pranati-phalke-7b7b74370">LinkedIn</a> •
+<a href="https://falkepranati.github.io/Personal-Portfolio/">Portfolio</a> •
+<a href="mailto:falkepranati@gmail.com">Email Me</a>
+
+</div>
 
 ---
 
@@ -112,6 +161,8 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 ### ✨ Learning Every Day. Building for Tomorrow.
 
-**Thanks for visiting my GitHub profile!** 💛
+*Thank you for visiting my GitHub profile!*
+
+**Made with 💙 by Pranati Phalke**
 
 </div>
