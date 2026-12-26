@@ -7,7 +7,7 @@
 
 *Learning • Building • Growing*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Aspiring+Software+Developer;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=D4AF37&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Aspiring+Software+Developer;Always+Learning+New+Technologies" />
 
 <a href="https://github.com/falkepranati">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -17,7 +17,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=falkepranati&style=flat-square&color=blue&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=falkepranati&style=flat-square&color=d4af37&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -96,14 +96,20 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 ---
 
-## 📈 Contribution Graph
-
-
 ## 📈 GitHub Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=falkepranati&bg_color=0d1117&color=d4af37&line=d4af37&point=ffd700&area=true&area_color=d4af37&hide_border=true&custom_title=Pranati's%20Contribution%20Activity" width="100%" alt="GitHub Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=falkepranati&bg_color=0d1117&color=d4af37&line=d4af37&point=ffd700&area=true&area_color=d4af37&hide_border=true&custom_title=Pranati's%20Contribution%20Activity" width="100%"/>
 
 </div>
 
+---
+
+<div align="center">
+
+### ✨ Learning Every Day. Building for Tomorrow.
+
+**Thanks for visiting my GitHub profile!** 💛
+
+</div>
