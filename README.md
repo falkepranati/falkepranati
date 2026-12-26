@@ -1,4 +1,5 @@
 
+
 <div align="center">
 
 # PRANATI PHALKE
@@ -7,13 +8,12 @@
 
 *Learning • Building • Growing*
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Aspiring+Software+Developer;Always+Learning+New+Technologies" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Aspiring+Software+Developer;Always+Learning+New+Technologies" />
 
 <a href="https://github.com/falkepranati">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/pranati-phalke-7b7b74370">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -26,18 +26,24 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 BCA Student
+- 🎓 BCA Student.
 - 💻 Interested in Software Development and Web Development.
 - 🌱 Currently improving my programming skills.
 - 🚀 Working on TravelMate – Travel Planning and Management System.
 - 🤝 Interested in learning, collaboration and new opportunities.
 - 📍 Maharashtra, India.
 
+---
+
 ## 🛠️ Technical Skills
 
-<p align="center">
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=java,python,php,html,css,javascript,mysql,git,github,vscode,eclipse"/>
-</p>
+
+</div>
+
+---
 
 ## 🚀 Featured Project
 
@@ -68,6 +74,8 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 </div>
 
+---
+
 ## 🔥 GitHub Streak
 
 <div align="center">
@@ -76,19 +84,23 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 
 </div>
 
+---
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=falkepranati&theme=tokyonight&no-frame=true&row=1&column=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=falkepranati&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" width="100%"/>
 
 </div>
+
+---
 
 ## 📈 Contribution Graph
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=falkepranati&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=falkepranati&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 </div>
 
@@ -101,3 +113,4 @@ A desktop-based application developed using Java Swing, JDBC and MySQL.
 **Thanks for visiting my GitHub profile!** 💙
 
 </div>
+
